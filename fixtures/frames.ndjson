@@ -1,0 +1,10 @@
+{"id": "cap-01", "kind": "policy", "source": "CONTROL", "at": 100, "data": {"version": 1, "area": "REED", "grants": {"VERIFY": {"incident": "precise"}, "SCIENCE": {"trend": "grid"}}}}
+{"id": "cap-02", "kind": "grant", "source": "CONTROL", "at": 110, "data": {"grant": "OFF-7", "party": "VERIFY", "purpose": "incident", "area": "REED", "view": "precise", "validFrom": 110, "validUntil": 9000, "captureFrom": 0, "captureUntil": 15000}}
+{"id": "cap-03", "kind": "clip", "source": "REED-1", "at": 120, "data": {"clip": "AC-34", "captureMs": 115, "class": "ambiguous", "count": 6}}
+{"id": "cap-04", "kind": "link", "source": "MARSH-EDGE", "at": 600, "data": {"peer": "CONTROL", "online": false}}
+{"id": "cap-05", "kind": "claim", "source": "VERIFY", "at": 1000, "data": {"request": "V-4", "area": "REED", "purpose": "incident", "grant": "OFF-7", "captureFrom": 0, "captureUntil": 6000, "acceptGrid": true}}
+{"id": "cap-06", "kind": "claim", "source": "SCIENCE", "at": 1100, "data": {"request": "S-8", "area": "REED", "purpose": "trend", "captureFrom": 0, "captureUntil": 7000, "acceptGrid": true}}
+{"id": "cap-07", "kind": "policy", "source": "CONTROL", "at": 1300, "data": {"version": 2, "area": "REED", "grants": {"VERIFY": {"incident": "grid"}, "SCIENCE": {"trend": "grid"}}}}
+{"id": "cap-08", "kind": "clip", "source": "REED-2", "at": 10300, "data": {"clip": "AC-49", "captureMs": 5500, "class": "confirmed", "count": 2}}
+{"id": "cap-09", "kind": "link", "source": "MARSH-EDGE", "at": 11000, "data": {"peer": "CONTROL", "online": true}}
+{"id": "cap-10", "kind": "claim", "source": "VERIFY", "at": 11500, "data": {"request": "V-4", "area": "REED", "purpose": "incident", "grant": "OFF-7", "captureFrom": 0, "captureUntil": 6000, "acceptGrid": true}}

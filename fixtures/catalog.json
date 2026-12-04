@@ -1,0 +1,47 @@
+{
+  "probes": [
+    {
+      "id": "REED-1",
+      "area": "REED",
+      "x": 233,
+      "y": 708,
+      "relay": "MARSH-EDGE"
+    },
+    {
+      "id": "REED-2",
+      "area": "REED",
+      "x": 249,
+      "y": 714,
+      "relay": "MARSH-EDGE"
+    },
+    {
+      "id": "BANK-1",
+      "area": "BANK",
+      "x": 455,
+      "y": 884,
+      "relay": "MARSH-EDGE"
+    }
+  ],
+  "views": {
+    "grid": {
+      "side": 100,
+      "fields": [
+        "cell",
+        "slot",
+        "class",
+        "count"
+      ]
+    },
+    "precise": {
+      "fields": [
+        "probe",
+        "x",
+        "y",
+        "captureMs",
+        "class",
+        "count"
+      ]
+    }
+  },
+  "gridSlotMs": 60000
+}
