@@ -12,7 +12,7 @@
       "area": "REED",
       "x": 249,
       "y": 714,
-      "relay": "MARSH-EDGE"
+      "relay": "BANK-EDGE"
     },
     {
       "id": "BANK-1",
@@ -43,5 +43,11 @@
       ]
     }
   },
-  "gridSlotMs": 60000
+  "gridSlotMs": 60000,
+  "caseAllowances": {
+    "CASE-7": {
+      "area": "REED",
+      "maxExactMs": 480000
+    }
+  }
 }
